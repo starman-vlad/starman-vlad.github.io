@@ -1,13 +1,13 @@
 const testimonials = [{
     title: 'Fort Health',
     description: 'Fort Health: Virtual Mental Health For Children And Adolescents',
-    img: '/assets/companies/fort_health.jpg',
+    img: '/assets/companies/fort_health.webp',
     url: 'https://www.forthealth.com',
     width: 160
   }, {
     title: 'Bottomline',
     description: 'Bottomline: Business Payment Transformation',
-    img: '/assets/companies/bottomline.png',
+    img: '/assets/companies/bottomline.webp',
     url: 'https://www.bottomline.com',
     width: 339
   }, {
@@ -19,19 +19,19 @@ const testimonials = [{
   }, {
     title: 'All of Us Research Program',
     description: 'All of Us Research Program: National Institutes of Health (NIH)',
-    img: '/assets/companies/all_of_us.png',
+    img: '/assets/companies/all_of_us.webp',
     url: 'https://allofus.nih.gov',
     width: 287
   }, {
     title: 'Emerson Collective',
     description: 'Emerson Collective: Investment company',
-    img: '/assets/companies/emerson_collective.png',
+    img: '/assets/companies/emerson_collective.webp',
     url: 'https://www.emersoncollective.com/',
     width: 339
   }, {
     title: 'WaterBit',
     description: 'WaterBit: Farm equipment supplier ',
-    img: '/assets/companies/waterbit.png',
+    img: '/assets/companies/waterbit.webp',
     url: 'https://www.linkedin.com/company/waterbit-inc',
     width: 300
 }];
